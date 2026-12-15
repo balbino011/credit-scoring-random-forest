@@ -1,0 +1,18 @@
+# Ambiente virtual e credenciais
+.venv/
+venv/
+.env
+
+# Dados e modelos pesados
+data/raw/*
+data/processed/*
+models/*.joblib
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!models/.gitkeep
+
+# Cache do Python e Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
