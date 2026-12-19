@@ -1,10 +1,10 @@
-# 💳 Credit Scoring — Previsão de Risco de Inadimplência
+# Credit Scoring — Previsão de Risco de Inadimplência
 
 Pipeline modular de Machine Learning para previsão de inadimplência em até 2 anos (Credit Scoring), construído seguindo boas práticas de Engenharia de Dados, Ciência de Dados e explicabilidade de modelos.
 
 ---
 
-## 🎯 Objetivo do Projeto
+## Objetivo do Projeto
 
 Desenvolver um modelo capaz de estimar a probabilidade de um cliente se tornar inadimplente, utilizando uma arquitetura modular (separação entre ingestão, engenharia de variáveis, treinamento e avaliação visual) e garantindo interpretabilidade das decisões com **SHAP**.
 
@@ -29,7 +29,7 @@ Desenvolver um modelo capaz de estimar a probabilidade de um cliente se tornar i
 └── README.md
 (Nota: os arquivos pesados em data/ e models/ são gerenciados localmente e ignorados via .gitignore).
 
-🔄 Etapas Concluídas (Módulos 1 a 5)
+Etapas Concluídas (Módulos 1 a 5)
 Ingestão de Dados (src/data_ingestion.py):
 
 Extração via kagglehub com separação entre camada bruta (data/raw/credit_raw.parquet) e limpa (data/processed/credit_clean.parquet).
@@ -64,7 +64,7 @@ Definição do ponto de corte de negócio em threshold = 0.60 (priorizando prote
 
 Explicabilidade global (Beeswarm Plot) e local/individual (Waterfall Plot) com SHAP.
 
-🚀 Como Executar o Pipeline
+Como Executar o Pipeline
 Bash
 # 1. Criar e ativar o ambiente virtual
 python -m venv .venv
