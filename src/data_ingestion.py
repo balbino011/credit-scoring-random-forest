@@ -18,6 +18,7 @@ logging.basicConfig(
 # Configurações da fonte no Kaggle e destino local
 KAGGLE_DATASET_HANDLE = "brycecf/give-me-some-credit-dataset"
 KAGGLE_FILE_NAME = "cs-training.csv"
+RAW_DATA_PATH = Path("data/raw/credit_raw.parquet")
 PROCESSED_DATA_PATH = Path("data/processed/credit_clean.parquet")
 
 # Dicionário para padronização dos nomes das colunas (snake_case)
@@ -115,6 +116,7 @@ def run_ingestion() -> None:
     """Orquestra a execução completa do Módulo 1."""
     check_credentials()
     df_raw = extract_from_kaggle(KAGGLE_DATASET_HANDLE, KAGGLE_FILE_NAME)
+    save_parquet(df_raw, RAW_DATA_PATH)
     df_clean = clean_data(df_raw)
     save_parquet(df_clean, PROCESSED_DATA_PATH)
 
